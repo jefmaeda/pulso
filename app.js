@@ -1,15 +1,15 @@
 const stations = {
   calm: [
     { id: "lofi", title: "Lofi para focar", subtitle: "beats suaves · sem vocal", category: "Foco", icon: "☁", type: "rádio ao vivo", video: "jfKfPfyJRdk", tag: "PULSO · CALMA", art: "um respiro<br>entre tarefas" },
-    { id: "classical", title: "Clássica para estudar", subtitle: "piano e orquestra · instrumental", category: "Clássica", icon: "♫", type: "seleção instrumental", video: null, search: "classical music for studying instrumental", tag: "PULSO · CLÁSSICA", art: "espaço para<br>pensar melhor" },
+    { id: "classical", title: "Clássica para estudar", subtitle: "piano e orquestra · busca guiada", category: "Clássica", icon: "♫", type: "busca no YouTube", video: null, search: "classical music for studying instrumental", tag: "PULSO · CLÁSSICA", art: "espaço para<br>pensar melhor" },
     { id: "rain", title: "Chuva & concentração", subtitle: "lofi, chuva e uma janela acesa", category: "Foco", icon: "☂", type: "seleção instrumental", video: "jfKfPfyJRdk", tag: "PULSO · FOCO", art: "deixe o mundo<br>um pouco distante" },
-    { id: "meditation", title: "Pausa tranquila", subtitle: "sons suaves · desacelerar", category: "Meditação", icon: "◌", type: "seleção instrumental", video: null, search: "calm meditation instrumental music no vocals", tag: "PULSO · PAUSA", art: "um minuto<br>só seu" }
+    { id: "meditation", title: "Pausa tranquila", subtitle: "sons suaves · busca guiada", category: "Meditação", icon: "◌", type: "busca no YouTube", video: null, search: "calm meditation instrumental music no vocals", tag: "PULSO · PAUSA", art: "um minuto<br>só seu" }
   ],
   energy: [
     { id: "synthwave", title: "Synthwave para despertar", subtitle: "sintetizadores · sem vocal", category: "Synthwave", icon: "✳", type: "rádio ao vivo", video: "4xDzrJKXOOY", tag: "PULSO · ATIVAR", art: "acenda as luzes<br>por dentro" },
     { id: "electronic", title: "Eletrônica instrumental", subtitle: "batida firme · sem letra", category: "Eletrônica", icon: "ϟ", type: "seleção instrumental", video: "4xDzrJKXOOY", tag: "PULSO · ENERGIA", art: "um pouco mais<br>de movimento" },
-    { id: "drum", title: "Ritmo acelerado", subtitle: "drum & bass · instrumental", category: "Drum & bass", icon: "⌁", type: "seleção instrumental", video: null, search: "instrumental drum and bass mix no vocals", tag: "PULSO · RITMO", art: "encontre o<br>próximo impulso" },
-    { id: "game", title: "Energia de jogo", subtitle: "trilha épica · foco ativo", category: "Trilhas", icon: "◇", type: "seleção instrumental", video: null, search: "epic instrumental gaming music no vocals", tag: "PULSO · MISSÃO", art: "mais presença<br>no agora" }
+    { id: "drum", title: "Ritmo acelerado", subtitle: "drum & bass · busca guiada", category: "Drum & bass", icon: "⌁", type: "busca no YouTube", video: null, search: "instrumental drum and bass mix no vocals", tag: "PULSO · RITMO", art: "encontre o<br>próximo impulso" },
+    { id: "game", title: "Energia de jogo", subtitle: "trilha épica · busca guiada", category: "Trilhas", icon: "◇", type: "busca no YouTube", video: null, search: "epic instrumental gaming music no vocals", tag: "PULSO · MISSÃO", art: "mais presença<br>no agora" }
   ]
 };
 
