@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101613" />
+    <meta name="description" content="Pulso — um lugar para encontrar o ritmo certo para o seu dia." />
+    <title>Pulso — encontre seu ritmo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-mode="calm">
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Pulso, início">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          <span>pulso</span>
+        </a>
+        <div class="topbar-note"><span class="live-dot"></span> seu espaço de foco</div>
+        <button class="icon-button help-button" id="help-button" aria-label="Como funciona" title="Como funciona">
+          <span aria-hidden="true">?</span>
+        </button>
+      </header>
+
+      <main>
+        <section class="intro">
+          <div class="intro-copy">
+            <p class="eyebrow">um som para cada momento</p>
+            <h1>Encontre o seu <span>ritmo.</span></h1>
+            <p class="intro-text">Mais calma para continuar. Mais energia quando o dia pede.</p>
+          </div>
+          <div class="sound-orbit" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="orbit-core"><span class="wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <span class="orbit-star star-one">✳</span><span class="orbit-star star-two">✳</span>
+          </div>
+        </section>
+
+        <section class="mode-switch" aria-label="Escolha seu ritmo">
+          <button class="mode-tab is-active" data-mode-button="calm" aria-pressed="true">
+            <span class="mode-icon calm-icon" aria-hidden="true">☾</span>
+            <span class="mode-label"><strong>Acalmar</strong><small>baixar o ritmo</small></span>
+            <span class="tab-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button class="mode-tab" data-mode-button="energy" aria-pressed="false">
+            <span class="mode-icon energy-icon" aria-hidden="true">✳</span>
+            <span class="mode-label"><strong>Ativar</strong><small>acordar a mente</small></span>
+            <span class="tab-arrow" aria-hidden="true">↗</span>
+          </button>
+        </section>
+
+        <section class="listen-layout">
+          <div class="browse-column">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow" id="section-kicker">no seu tempo</p>
+                <h2 id="section-title">Escolha uma atmosfera</h2>
+              </div>
+              <span class="track-count" id="track-count">4 caminhos</span>
+            </div>
+            <div class="category-row" id="category-row" aria-label="Categorias"></div>
+            <div class="station-list" id="station-list"></div>
+            <p class="quiet-note"><span aria-hidden="true">◉</span> Só instrumental. Sem vozes ou letras na seleção.</p>
+          </div>
+
+          <aside class="player-panel" aria-label="Player">
+            <div class="player-topline"><span class="playing-indicator"><i></i><i></i><i></i></span><span id="player-status">pronto para tocar</span><button id="popout-button" class="popout-button" title="Abrir no YouTube" aria-label="Abrir no YouTube">↗</button></div>
+            <div class="artwork" id="artwork">
+              <div class="artwork-grain"></div>
+              <div class="artwork-sun"></div>
+              <div class="artwork-ridge ridge-back"></div><div class="artwork-ridge ridge-front"></div>
+              <div class="artwork-caption"><span id="artwork-tag">PULSO · CALMA</span><strong id="artwork-title">um respiro<br />entre tarefas</strong></div>
+              <span class="artwork-mark" aria-hidden="true">p.</span>
+            </div>
+            <div class="now-playing">
+              <div class="track-meta"><span class="eyebrow" id="track-type">rádio ao vivo</span><h3 id="track-title">lofi para focar</h3><p id="track-subtitle">beats suaves · sem vocal</p></div>
+              <button class="save-button" id="save-button" aria-label="Salvar estação" title="Salvar estação">♡</button>
+            </div>
+            <div class="player-actions">
+              <button class="mini-action" id="previous-button" aria-label="Estação anterior" title="Estação anterior">|◀</button>
+              <button class="play-button" id="play-button" aria-label="Tocar estação" title="Tocar"><span id="play-symbol">▶</span></button>
+              <button class="mini-action" id="next-button" aria-label="Próxima estação" title="Próxima estação">▶|</button>
+            </div>
+            <div class="volume-row"><span aria-hidden="true">⌕</span><input id="volume-control" type="range" min="0" max="100" value="65" aria-label="Volume" /><span class="volume-value" id="volume-value">65%</span></div>
+            <div class="embed-wrap" id="embed-wrap" aria-label="Player de música"></div>
+            <p class="provider-note">A música toca pelo YouTube. Anúncios e disponibilidade dependem da plataforma.</p>
+          </aside>
+        </section>
+      </main>
+
+      <footer class="footer"><span>feito para acompanhar o seu dia</span><span>pulso <i>●</i> beta pessoal</span></footer>
+    </div>
+
+    <dialog id="help-dialog" class="help-dialog">
+      <button class="dialog-close" id="dialog-close" aria-label="Fechar">×</button>
+      <p class="eyebrow">um aviso rápido</p><h2>Você escolhe o ritmo.</h2>
+      <p>O Pulso organiza estações instrumentais do YouTube em dois momentos: Acalmar e Ativar. Use o botão de tocar para começar — o navegador bloqueia áudio automático.</p>
+      <p>O player vem do YouTube, então pode exibir anúncios, pedir interação e mudar de disponibilidade. O Pulso não armazena nem baixa músicas.</p>
+      <button class="dialog-ok" id="dialog-ok">Entendi</button>
+    </dialog>
+    <script src="./app.js"></script>
+  </body>
+</html>
