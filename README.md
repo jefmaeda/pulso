@@ -8,10 +8,7 @@ Abra `index.html` no navegador. O site é estático e não precisa de instalaç�
 
 ## Publicar no GitHub Pages
 
-1. Crie um repositório público chamado `pulso`.
-2. Envie os arquivos desta pasta para a raiz do repositório.
-3. Em **Settings → Pages**, escolha **Deploy from a branch**, branch `main` e pasta `/ (root)`.
-4. O GitHub Pages vai publicar um endereço `https://SEU-USUARIO.github.io/pulso/`.
+O repositório já inclui um workflow que publica o site a cada push na branch `main`. Ative **Settings → Pages → Source → GitHub Actions** uma vez. O endereço será `https://SEU-USUARIO.github.io/pulso/`.
 
 ## Música e limitações
 
